@@ -1,0 +1,304 @@
+%-------------------------
+%  in Latex
+% License : MIT
+%------------------------
+
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\setlength{\multicolsep}{0pt} 
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.5in}
+%\addtolength{\evensidemargin}{-0.5in}
+%\addtolength{\textwidth}{1in}
+\usepackage[most]{tcolorbox}
+\tcbset{
+	frame code={}
+	center title,
+	left=0pt,
+	right=0pt,
+	top=0pt,
+	bottom=0pt,
+	colback=gray!20,
+	colframe=white,
+	width=\dimexpr\textwidth\relax,
+	enlarge left by=-2mm,
+	boxsep=4pt,
+	arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{:\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1},\hspace{0.3mm}#2 & \textit{\small{#3}} 
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#4}} \\
+        \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#3}} \\
+        \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+% \renewcommand{\labelitemii}{$\circ$}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%%%%%% DEFINE ELEMENTS HERE %%%%%%%
+\newcommand{\name}{Mihir Karandikar} % Your Name
+\newcommand{\course}{B.Tech - Computer Science Engineering} % Your Course
+\newcommand{\roll}{200001044} % Your Roll No.
+\newcommand{\phone}{9552946121} % Your Phone Number
+\newcommand{\emaila}{cse200001044@iiti.ac.in} %Email 1
+\newcommand{\emailb}{mihirkkarandikar@gmail.com} %Email 2
+\newcommand{\linkedin}{mihir-karandikar-505177214} %linkedin
+
+
+
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+%----------HEADING-----------------
+
+
+
+{
+\begin{tabularx}{\linewidth}{L r}
+  \textbf{\LARGE \name} 
+  \\{Roll No.:\roll} & +91-\phone\\ 
+  \course &  \href{mailto:\emaila}{\emaila} \\ 
+  {} & \href{mailto:\emailb}{\emailb}
+  \\{Indian Institute Of Technology Indore} & \href{https://www.linkedin.com/in/\linkedin/}{linkedin.com/in/\linkedin}
+\end{tabularx}
+}
+
+
+
+
+\section{Education}
+\setlength{\tabcolsep}{5pt} % Default value: 6pt
+% \renewcommand{\arraystretch}{1.1} % Default value: 1
+\small{\begin{tabularx}
+{\dimexpr\textwidth-3mm\relax}{|c|C|c|c|}
+  \hline
+  \textbf{Degree/Certificate } & \textbf{Institute/Board} & \textbf{CGPA/Percentage} & \textbf{Year}\\
+  \hline
+  B.Tech. Major & Indian Institute of Technology Indore& 9.48 (Current) & 2020-Present\\
+
+ %Optional
+  \hline
+  Senior Secondary & MSBSHSE (Maharahstra State Board) & 93.7\% & 2020 \\
+  \hline
+  Secondary & ICSE Board & 94.8\% & 2018 \\
+  \hline
+\end{tabularx}}
+\vspace{-2mm}
+
+%-----------EXPERIENCE-----------------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {D. E. Shaw India}{Hyderabad, India}
+      {Technology Developer Intern}{May. 2023 - Jun. 2023}
+      \resumeItemListStart
+    \item {Worked on Private Credit Deal Memo and Onboarding Tool}
+    \item {Worked on several technologies such as Python, React, SQL, MongoDB and Caching}
+    \resumeItemListEnd
+      
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+%-----------PROJECTS-----------------
+\section{Projects}
+\resumeSubHeadingListStart
+    
+    \resumeProject
+      {Route Planning for Optimized On-Time Delivery} %Project Name
+      {Inter IIT 2023} %Project Name, Location Name
+      {Jan 2023 - February 2023} %Event Dates
+      {\href{https://github.com/DaemonLab/Route-Planning}{Github}} %Website
+      \resumeItemListStart
+        \item {This app is used to achieve Efficient On-Time Delivery and serve as a platform for warehouse managers and delivery personnels. It creates a space for the item scanning employees and warehouse managers to efficiently manage the scanning, logging, dispatch, and monitoring of goods from a single place.}
+    \resumeItemListEnd
+    
+        \resumeProject
+      {Central Web System} %Project Name
+      {Project under Student's Gymkhana Web Team} %Project Name, Location Name
+      {January 2022} %Event Date
+      {\href{https://github.com/Web-Team-IITI-Gymkhana/Gymkhana-IITI}{Github}} %Website
+      \resumeItemListStart
+        \item {This website was built by the Gymkhana Web Team to serve as a centralized website for the numerous clubs and departments of IIT Indore}
+        \item {MERN Stack was used as the tech stack for this website}
+        \item{I was the lead contributor in this project and was responsible was most of the backend code}
+    \resumeItemListEnd
+    
+    \resumeProject
+      {Online Examination System} %Project Name
+      {Project for Software Engineering Lab} %Project Name, Location Name
+      {February 2022} %Event Date
+      {\href{https://github.com/MihirK1212/G6-P16-Online-Examination-System}{Github}} %Website
+      \resumeItemListStart
+        \item {Online Examination System” creates a space for Admin, Instructors and Students for conducting and evaluating online exams.}
+        \item {MERN Stack was used as the tech stack for this website}
+    \resumeItemListEnd
+      
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+
+\section{Technical Skills}
+ \resumeHeadingSkillStart
+  \resumeSubItem{Programming} % Category
+    {Python, C++, JavaScript, CSS, HTML, Tyepscript, Java*}
+ \resumeSubItem{Domains} % Category
+    {Data Structures and Algorithms, Machine Learning, Web Development, Object Oriented Programming }  
+ \resumeSubItem{Tools/Frameworks} % Category
+    { Flask, Django, NodeJS, NestTS, React,  Keras, Tensorflow, PyTorch, MongoDB, MySQL}
+ \resumeSubItem{Operating Systems}
+ {Windows,Linux} 
+ \resumeSubItem{DevOps}
+ {Git, Docker, AWS} 
+ \hfill \textit{\footnotesize{* Elementary proficiency}}
+ \hspace{3mm}
+ \resumeHeadingSkillEnd
+ 
+ \section{Key courses taken}
+\resumeHeadingSkillStart
+\resumeSubItem{Computer Science}
+ {Data Base \& Information Systems, Data Structures \& Algorithms , Automata Theory \& Logic, Software Engineering, Design and Analysis of Algorithms (Received AP i.e. Exceptional Performance grade), Computer Networks (Received AP grade), Operating Systems}
+ 
+ \resumeSubItem{Mathematics} % Category
+    {Calculus, Linear Algebra, Differential Equations, 	Complex Analysis, Numerical Methods}
+
+%  \resumeSubItem{Electrical and Electronics} % Category
+%     {Advanced Control Systems, Digital Systems, Microprocessors} % Skills
+ \resumeHeadingSkillEnd
+
+
+\section{Positions of Responsibility}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+\resumePOR{Club Head} % Position
+    {Gymkhana Web Team, IIT Indore} %Club,Event
+    {Feb. 2022 - Feb. 2023} %Tenure Period
+\resumePOR{Member, Projects and Events Team} % Position
+    {Cyanptics Club, IIT Indore} %Club,Event
+    {August. 2021 - Present} %Tenure Period
+    
+\resumePOR{Team Lead} % Position
+    {Inter IIT'23 Grow Simplee's High Prep Problem Statement} %Club,Event
+    {Jan. 2023 - Feb. 2023} %Tenure Period
+
+% \resumePOR{Mentor} % Position
+%     {For five teams in IITISoC22} %Club,Event
+%     {June. 2022 - Present} %Tenure Period
+\resumeSubHeadingListEnd
+
+\vspace{-4mm}
+
+
+\section{Achievements}
+\vspace{-0.2mm}
+\resumeSubHeadingListStart
+\resumePOR{Bronze Medal} % Award
+    { IITB TechFest} % Event
+    {2022} %Event Year
+\resumePOR{Bronze Medal} % Award
+    { Inter-IIT} % Event
+    {2022} %Event Year
+% \resumePOR{Second Postion} % Award
+%     { Kaggle Pokemon Detection Challenge} % Event
+%     {2021} %Event Year
+
+\resumePOR{Highest Rated 1609 (Expert)} % Award
+    { Codeforces} % Event
+    {2022} %Event Year
+\resumePOR{Ranked Fourth (in Batch) with 400+ questions solved} % Award
+    { Interviewbit} % Event
+    {2022} %Event Year
+\resumeSubHeadingListEnd
+% \vspace{-2mm}
+\hspace*{-5mm}\rule{1.035\textwidth}{0.1mm}
+
+
+%-------------------------------------------
+\end{document}
