@@ -114,6 +114,12 @@
   {\small\textbf{#1:} #2\par}
 }
 
+% Compact skill rows: same size as \small, slightly tighter leading
+
+\newcommand{\resumeSkillDense}[2]{%
+  {\fontsize{9}{10}\selectfont\textbf{#1:} #2\par}%
+}
+
 % Resume bullet
 
 \newcommand{\resumeItem}[1]{%
@@ -208,6 +214,16 @@
 
 \section{Experience}
 
+{\small
+  Built high-performance financial systems spanning  performance 
+  computation engine, portfolio management, and real-time trading using 
+  \textbf{Python, Redis, and Kafka}.
+  Developed \textbf{agentic AI capabilities with Claude} and mentored the 
+  development of \textbf{LLM-powered retrieval systems} using 
+  \textbf{LangChain/LangGraph}.
+  \par
+}
+
 \resumeSubheading
   {Software Developer}
   {Jun 2024 -- Present}
@@ -224,45 +240,43 @@
   }
 
   \resumeItem{
-    Optimized a widely used investment performance dashboard
-    with \textbf{multithreaded computations and warmups};
-    modularized its backend to simplify integration of new
-    asset classes and data sources.
+    Built \textbf{Claude-based agent capabilities} through
+    agent harness engineering, skills, and knowledge bases.
   }
 
   \resumeItem{
-    Reduced load time from
-    \textbf{5--6 seconds to approximately 100 ms}
-    using Redis caching in the Node.js layer; implemented
-    Kafka-driven cache invalidation to refresh data following
-    upstream changes.
+    Mentored development of an \textbf{LLM retrieval pipeline}
+    using LangChain/LangGraph tool calling, parsing, fuzzy search,
+    and filtering, with LLM-as-judge evaluation.
   }
 
   \resumeItem{
-    Developed Private Credit data infrastructure spanning
-    \textbf{billions of records} for a portfolio dashboard
-    consolidating positions and profit and loss (P\&L).
-    Centralized business logic and exposed data through
-    consistent application programming interfaces (APIs).
+    Optimized investment performance computations with
+    \textbf{multithreading and warmups}; modularized the dashboard
+    backend to simplify integration of asset classes and data sources.
   }
 
   \resumeItem{
-    Built a core trade-placement component to replace manual
-    Excel workflows; integrated Kafka-powered \textbf{real-time
-    data and ticker updates} into the trading tool.
+    Accelerated dashboard loading with Redis caching in Node.js,
+    reducing latency from \textbf{5--6 seconds to approximately 100 ms};
+    used Kafka-driven invalidation to refresh data after upstream changes.
   }
 
   \resumeItem{
-    Developed \textbf{Claude-based agent capabilities} through
-    skills, knowledge bases, and agent harness engineering.
+    Built Private Credit infrastructure spanning \textbf{billions of records},
+    centralizing business logic and exposing consistent APIs to consolidate
+    portfolio positions and profit and loss (P\&L) in a dashboard.
   }
 
   \resumeItem{
-    Guided development of an \textbf{LLM-driven information-retrieval
-    pipeline} using LangChain/LangGraph tool calling, parsing,
-    fuzzy search, and filtering, with LLM-as-judge evaluation.
+    Built a core trade-placement tool using Kafka streaming
+    to deliver \textbf{real-time data and updates}.
   }
 
+  \resumeItem{
+    Developed \textbf{centralized, reusable GitHub Actions workflows}
+    to automate frontend and backend deployments.
+  }
   % TODO: Quantify user base, supported asset classes,
   % integration time, trade volume, or manual effort saved.
 
@@ -793,48 +807,52 @@ resource-efficient human activity recognition.
 
 %-----------SKILLS-----------
 
-\section{Skills}
+\section{Technical Skills}
+\vspace{-2pt}
 
-\resumeSkill
+\begingroup
+\setlength{\parskip}{0.75pt}
+\resumeSkillDense
   {Languages}
   {Python, C++, JavaScript, TypeScript, Java, SQL, HTML, CSS}
 
-\resumeSkill
+\resumeSkillDense
   {Web \& Backend}
   {FastAPI, Flask, Django, Node.js, NestJS, Express, React,
    Next.js, REST APIs, WebSockets}
 
-\resumeSkill
+\resumeSkillDense
   {Databases \& Messaging}
   {Redis, MongoDB, Firestore, Relational and NoSQL Databases,
    Apache Kafka, Kafka Connect, Celery}
 
-\resumeSkill
+\resumeSkillDense
   {Distributed Systems}
   {Distributed Task Management, Cache Invalidation,
    Event Streaming, Concurrent Programming}
 
-\resumeSkill
+\resumeSkillDense
   {Machine Learning \& AI}
   {PyTorch, TensorFlow, Gymnasium, Stable-Baselines3,
    PPO, Reinforcement Learning, Contrastive Learning,
    Multimodal Learning}
 
-\resumeSkill
+\resumeSkillDense
   {AI Agents}
   {Large Language Models (LLMs), Claude Agent SDK,
    Model Context Protocol (MCP), Agent Orchestration,
    Tool Integration}
 
-\resumeSkill
+\resumeSkillDense
   {Systems \& Networking}
   {Multithreading, TCP Sockets, POSIX Shared Memory,
    Interprocess Communication (IPC), RESP, Ryu, Mininet, SFML}
 
-\resumeSkill
+\resumeSkillDense
   {Developer Tools \& Platforms}
   {Git, Docker, Amazon Web Services (AWS), CMake,
-   TensorBoard, Linux, Windows}
+   TensorBoard, Linux, Windows, Kubernetes, GitHub Actions}
+\endgroup
 
 
 %-----------HONORS AND AWARDS-----------
