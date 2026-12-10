@@ -1,0 +1,951 @@
+﻿%-------------------------
+% Compact ATS-Friendly Master Resume (Long Version)
+% Based on Jake Gutierrez's resume template
+% https://github.com/sb2nov/resume
+% License: MIT
+%
+% Master resume: retain the full factual record.
+% Tailor Short/MS versions separately.
+% Compile using pdfLaTeX.
+%-------------------------
+
+\documentclass[a4paper,10pt]{article}
+
+%----------PACKAGES----------
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[english]{babel}
+\usepackage[hidelinks]{hyperref}
+
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+%----------PAGE FORMATTING----------
+
+\pagestyle{empty}
+\raggedright
+\raggedbottom
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\urlstyle{same}
+
+%----------SECTION FORMATTING----------
+
+\titleformat{\section}
+  {\normalfont\fontsize{11}{12}\selectfont\bfseries}
+  {}
+  {0pt}
+  {}
+  [\vspace{-2pt}\titlerule]
+
+\titlespacing*{\section}{0pt}{7pt}{4pt}
+
+%----------LIST FORMATTING----------
+
+\setlist[itemize]{
+  label=\textbullet,
+  leftmargin=0.16in,
+  labelsep=0.06in,
+  itemsep=1pt,
+  topsep=2pt,
+  parsep=0pt,
+  partopsep=0pt
+}
+
+%----------CUSTOM COMMANDS----------
+
+% Experience: position, dates, organization, location
+
+\newcommand{\resumeSubheading}[4]{%
+  \par\addvspace{3pt}
+  \textbf{#1}\hfill\mbox{\small #2}\par
+  \nopagebreak[4]
+  {\small\textit{#3}\hfill\mbox{\textit{#4}}}\par
+  \nopagebreak[4]
+}
+
+% Education: institution, location, qualification, dates
+
+\newcommand{\resumeEducationHeading}[4]{%
+  \par\addvspace{3pt}
+  \textbf{#1}\hfill\mbox{\small #2}\par
+  \nopagebreak[4]
+  {\small #3\hfill\mbox{#4}}\par
+}
+
+% Projects: title, technologies, repository URL
+
+\newcommand{\resumeProjectHeading}[3]{%
+  \par\addvspace{3pt}
+  {\small
+    \textbf{#1}\enspace|\enspace
+    \textit{#2}\hfill
+    \mbox{\href{#3}{\underline{Code}}}
+  }\par
+  \nopagebreak[4]
+}
+
+% Research: title, URL, authors, publication venue/status
+
+\newcommand{\resumePaperHeading}[4]{%
+  \par\addvspace{4pt}
+  {\small\textbf{\href{#2}{#1}}}\par
+  \nopagebreak[4]
+  {\small #3\enspace\textit{[#4]}}\par
+  \nopagebreak[4]
+}
+
+% Compact single-line entries for scores, awards, and leadership
+
+\newcommand{\resumeSingleLine}[2]{%
+  {\small #1\hfill\mbox{#2}\par}
+}
+
+% Compact skills and coursework categories
+
+\newcommand{\resumeSkill}[2]{%
+  {\small\textbf{#1:} #2\par}
+}
+
+% Compact skill rows: same size as \small, slightly tighter leading
+
+\newcommand{\resumeSkillDense}[2]{%
+  {\fontsize{9}{10}\selectfont\textbf{#1:} #2\par}%
+}
+
+% Resume bullet
+
+\newcommand{\resumeItem}[1]{%
+  \item #1
+}
+
+% Compact bullet lists
+
+\newcommand{\resumeItemListStart}{%
+  \begingroup
+  \small
+  \begin{itemize}
+}
+
+\newcommand{\resumeItemListEnd}{%
+  \end{itemize}
+  \endgroup
+}
+
+%-------------------------------------------
+% RESUME STARTS HERE
+%-------------------------------------------
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+  {\fontsize{20}{22}\selectfont\bfseries Mihir Karandikar}
+
+  \vspace{2pt}
+
+  {\small
+    +91-9552946121
+    \enspace|\enspace
+    \href{mailto:mihirkkarandikar@gmail.com}
+         {mihirkkarandikar@gmail.com}
+    \enspace|\enspace
+    \href{https://www.linkedin.com/in/mihir-karandikar-505177214/}
+         {\underline{LinkedIn}}
+    \enspace|\enspace
+    \href{https://github.com/MihirK1212}
+         {\underline{GitHub}}
+  }
+\end{center}
+
+\vspace{-7pt}
+
+
+%-----------EDUCATION-----------
+
+\section{Education}
+
+\resumeEducationHeading
+  {IIT Indore (CGPA 9.55/10, Dept. rank 3 out of  80)}
+  {Indore, Madhya Pradesh}
+  {Bachelor of Technology in Computer Science and Engineering}
+  {Nov 2020 -- May 2024}
+
+
+\resumeEducationHeading
+  {MP Junior College (93.7\%)}
+  {Pune, MH}
+  {Senior Secondary (MSBSHSE, Maharashtra State Board)}
+  {June 2018 -- Sep 2020}
+
+\resumeEducationHeading
+  {Vidya Valley School (94.7\%)}
+  {Pune, MH}
+  {Secondary (ICSE Board)}
+  {Graduated May 2018}
+
+
+%-----------TEST SCORES-----------
+
+\section{Test Scores}
+
+\resumeSingleLine
+  {\textbf{JEE Advanced}}
+  {AIR 1212}
+
+\resumeSingleLine
+  {\textbf{GRE}}
+  {335/340 (168Q/167V)}
+
+\resumeSingleLine
+  {\textbf{TOEFL}}
+  {118/120 (6.0 band)}
+
+
+%-----------EXPERIENCE-----------
+
+\section{Experience}
+
+{\small
+  Built high-performance financial systems spanning  performance 
+  computation engine, portfolio management, and real-time trading using 
+  \textbf{Python, Redis, and Kafka}.
+  Developed \textbf{agentic AI capabilities with Claude} and mentored the 
+  development of \textbf{LLM-powered retrieval systems} using 
+  \textbf{LangChain/LangGraph}.
+  \par
+}
+
+\resumeSubheading
+  {Software Developer}
+  {Jun 2024 -- Present}
+  {D. E. Shaw India}
+  {Hyderabad, Telangana}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Serve as the \textbf{primary technical point of contact}
+    for three critical trading applications: the performance
+    dashboard, portfolio platform and data layer, and
+    trade-placement tool.
+  }
+
+  \resumeItem{
+    Built \textbf{Claude-based agent capabilities} through
+    agent harness engineering, skills, and knowledge bases.
+  }
+
+  \resumeItem{
+    Mentored development of an \textbf{LLM retrieval pipeline}
+    using LangChain/LangGraph tool calling, parsing, fuzzy search,
+    and filtering, with LLM-as-judge evaluation.
+  }
+
+  \resumeItem{
+    Optimized investment performance computations with
+    \textbf{multithreading and warmups}; modularized the dashboard
+    backend to simplify integration of asset classes and data sources.
+  }
+
+  \resumeItem{
+    Accelerated dashboard loading with Redis caching in Node.js,
+    reducing latency from \textbf{5--6 seconds to approximately 100 ms};
+    used Kafka-driven invalidation to refresh data after upstream changes.
+  }
+
+  \resumeItem{
+    Built Private Credit infrastructure spanning \textbf{billions of records},
+    centralizing business logic and exposing consistent APIs to consolidate
+    portfolio positions and profit and loss (P\&L) in a dashboard.
+  }
+
+  \resumeItem{
+    Built a core trade-placement tool using Kafka streaming
+    to deliver \textbf{real-time data and updates}.
+  }
+
+  \resumeItem{
+    Developed \textbf{centralized, reusable GitHub Actions workflows}
+    to automate frontend and backend deployments.
+  }
+  % TODO: Quantify user base, supported asset classes,
+  % integration time, trade volume, or manual effort saved.
+
+\resumeItemListEnd
+
+
+\resumeSubheading
+  {Software Developer Intern}
+  {May 2023 -- Jun 2023}
+  {D. E. Shaw India}
+  {Hyderabad, Telangana}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Developed a Private Credit deal-onboarding tool that
+    consolidated \textbf{four deal stages} into a unified
+    pipeline and dashboard.
+  }
+
+  \resumeItem{
+    Automated deal-onboarding workflows and integrated the tool
+    with existing firm systems using Python, React, SQL,
+    MongoDB, caching layers, and internal frameworks.
+  }
+
+  % TODO: Quantify onboarding time saved, deal volume,
+  % or manual steps eliminated.
+
+\resumeItemListEnd
+
+
+%-----------PROJECTS-----------
+
+\section{Projects}
+
+%----------ASSISTANT GATEWAY----------
+
+\resumeProjectHeading
+  {Assistant Gateway}
+  {Python, FastAPI, Celery, Redis, Anthropic Claude}
+  {https://github.com/MihirK1212/assistant-gateway}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Developed a modular framework connecting large language
+    model (LLM) agents to backend services. A pluggable
+    FastAPI router exposes chat creation, messaging,
+    interaction history, and task-status APIs through
+    a single integration function.
+  }
+
+  \resumeItem{
+    Designed a provider-independent \texttt{Agent} interface
+    with a Claude Agent SDK implementation and Model Context
+    Protocol (MCP) integration, decoupling conversation
+    orchestration from model-specific execution and tool
+    registration.
+  }
+
+  \resumeItem{
+    Implemented a \texttt{RESTTool} interface to expose
+    backend REST APIs as tools accessible to LLM agents.
+  }
+
+  \resumeItem{
+    Developed \textbf{ClauqBTM}, a distributed task manager
+    backed by Celery and Redis, with subscription-based
+    task event notifications.
+  }
+
+  % TODO: Quantify supported tools, concurrent tasks,
+  % or integration effort, if measured.
+
+\resumeItemListEnd
+
+
+%----------CHRONO CACHE----------
+
+\resumeProjectHeading
+  {Chrono Cache}
+  {C++, Python, Apache Kafka, RESP}
+  {https://github.com/MihirK1212/chrono-cache}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Developed a Redis-like cache from scratch in C++,
+    using a chained hash map with lock striping
+    to support concurrent access.
+  }
+
+  \resumeItem{
+    Implemented thread-safe sorted sets using a
+    self-balancing AVL tree to support Redis
+    sorted-set operations.
+  }
+
+  \resumeItem{
+    Implemented Redis Serialization Protocol (RESP)
+    parsing and serialization, key-value commands,
+    time-to-live (TTL) expiration, and persistence
+    controls; developed a Python client for server
+    interaction.
+  }
+
+  \resumeItem{
+    Developed a multithreaded Transmission Control
+    Protocol (TCP) server with a \texttt{poll()}-based
+    event loop per worker to manage connection
+    acceptance, reads, writes, and termination.
+  }
+
+  \resumeItem{
+    Logged key-value updates, deletions, and TTL changes
+    to a compacted Kafka topic. Implemented startup
+    event replay with per-key sequence validation and
+    expiration handling to reconstruct key-value state.
+  }
+
+  % TODO: Add measured throughput, latency,
+  % concurrent connections, and recovery time.
+
+\resumeItemListEnd
+
+
+%----------2D RACER GAME AND RL AGENT----------
+
+\resumeProjectHeading
+  {2D Racer Game \& RL Agent}
+  {C++, SFML, Python, PPO, Gymnasium}
+  {https://github.com/MihirK1212/2d-racer-game-and-rl-agent}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Developed a C++/SFML racing game running at
+    \textbf{60 frames per second (FPS)}, featuring two cars,
+    a parametric rounded-rectangle track, oriented
+    bounding-box collision detection, eight directional
+    checkpoints, and wrong-way respawning.
+  }
+
+  \resumeItem{
+    Integrated the C++ game and Python agent through
+    lock-step POSIX shared-memory interprocess
+    communication (IPC), using a \textbf{216-byte packed
+    state structure} and action-state handshake flags
+    for frame-by-frame control without network transport.
+  }
+
+  \resumeItem{
+    Developed a Gymnasium environment with
+    \textbf{12 observation features and nine discrete actions},
+    incorporating speed, heading, wall distances, seven
+    raycasts, and collision state. Trained a reinforcement
+    learning (RL) agent using Proximal Policy Optimization
+    (PPO) and Stable-Baselines3's multilayer perceptron
+    (MLP) policy.
+  }
+
+  \resumeItem{
+    Designed a reward function incorporating track progress,
+    lap completion, collision avoidance, elapsed time, and
+    overtaking. Integrated TensorBoard logging, periodic
+    model checkpointing, and training resumption.
+  }
+
+  % TODO: Add verified training timesteps,
+  % lap completion rates, or collision rates.
+
+\resumeItemListEnd
+
+
+%----------ROUTE PLANNING----------
+% Long-version-exclusive content: retained unchanged.
+
+\resumeProjectHeading
+  {Route Planning for Optimized On-Time Delivery}
+  {Inter IIT 2023, Python, FastAPI, Next.js, MongoDB, C++}
+  {https://github.com/MihirK1212/warehouse-delivery-optimization}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Built a warehouse platform for item scanning, dispatch,
+    and shipment monitoring. A Next.js app and
+    FastAPI/MongoDB backend call C++ heuristics that cluster
+    deliveries onto riders and order routes by deadlines,
+    bag capacity, and travel cost, including insertion
+    of new pickups into active routes.
+  }
+
+  \resumeItem{
+    \textbf{Team lead} for Grow Simplee's high-preparation
+    problem statement; the work spanned software development,
+    competitive programming, machine learning, and hardware.
+  }
+
+  \resumeItem{
+    Ranked \textbf{6th among 23 IITs}.
+  }
+
+\resumeItemListEnd
+
+
+%----------RYU-MININET SDN CONTROLLER----------
+% Long-version-exclusive content: retained unchanged.
+
+\resumeProjectHeading
+  {RYU-Mininet SDN Controller}
+  {Python, Linux, RYU, Mininet}
+  {https://github.com/MihirK1212/ryu-mininet-sdn-routing}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Co-developed an SDN controller that discovers hosts
+    and switches in a Mininet network and computes
+    shortest paths with Dijkstra's algorithm using
+    link bandwidth and delay costs.
+  }
+
+  \resumeItem{
+    Supported connection requests by source, destination,
+    IPv4/MAC service, and required bandwidth, with
+    routing-rule generation for both traffic directions.
+  }
+
+\resumeItemListEnd
+
+
+%----------ONLINE EXAMINATION SYSTEM----------
+% Long-version-exclusive content: retained unchanged.
+
+\resumeProjectHeading
+  {Online Examination System}
+  {MongoDB, Express, React, Node.js}
+  {https://github.com/MihirK1212/online-examination-system}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Co-developed a MERN application for administering,
+    taking, and evaluating online exams, with separate
+    workflows for administrators, instructors, and students.
+  }
+
+  \resumeItem{
+    The platform supports Google login, course enrollment,
+    announcements, and subjective, objective, and numerical
+    questions. It automates objective and numerical grading,
+    with instructor grading and result review.
+  }
+
+\resumeItemListEnd
+
+
+%----------CENTRAL WEB SYSTEM----------
+% Long-version-exclusive content: retained unchanged.
+
+\resumeProjectHeading
+  {Central Web System}
+  {Students' Gymkhana Web Team, React, NestJS, MongoDB}
+  {https://github.com/MihirK1212/central-website}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Led development as the primary contributor and wrote
+    most of the backend for a shared website platform
+    serving IIT Indore's clubs and departments.
+  }
+
+  \resumeItem{
+    Developed a shared NestJS/MongoDB backend for
+    customizable club pages, events, projects,
+    announcements, and team information, paired
+    with a React frontend.
+  }
+
+  \resumeItem{
+    Enabled club heads to manage content and page sections
+    through an administrative interface, with separate
+    public-facing views for students and visitors.
+  }
+
+\resumeItemListEnd
+
+
+%----------SAAS METRICS ANALYSER----------
+% Long-version-exclusive content: retained unchanged.
+
+\resumeProjectHeading
+  {SaaS Metrics Analyser}
+  {Inter IIT 2022, Python, Flask, Firestore, ML, ETL}
+  {https://github.com/Web-Team-IITI-Gymkhana/data-bot}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Developed an ETL pipeline to extract financial data
+    from SEC EDGAR filings and tabulate SaaS metrics
+    such as lifetime value (LTV) and annual recurring
+    revenue (ARR).
+  }
+
+  \resumeItem{
+    Structured 10-K and 10-Q filing data by company and
+    reporting period in Firestore, retaining source-document
+    links and integrating 8-K sentiment data through
+    a Flask service.
+  }
+
+  \resumeItem{
+    Used ML models to score company growth sentiment,
+    achieving class-wise F1 scores of
+    \textbf{0.933, 0.804, and 0.794}
+    for bad, neutral, and good classifications, respectively.
+  }
+
+\resumeItemListEnd
+
+
+%-----------RESEARCH AND PUBLICATIONS-----------
+
+\section{Research and Publications}
+
+{\small
+Research on multimodal crisis informatics, natural language
+processing (NLP), computer vision, knowledge graphs, and
+resource-efficient human activity recognition.
+}\par
+
+
+%----------CRFINDER----------
+
+\resumePaperHeading
+  {A contrastive topic-aware attentive framework with label
+   encodings for post-disaster resource classification}
+  {https://doi.org/10.1016/j.knosys.2024.112526}
+  {S.~S.~Dar, \textbf{M.~Karandikar}, M.~Z.~U.~Rehman,
+   S.~Bansal, and N.~Kumar}
+  {Knowledge-Based Systems}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Contributed to the design of \textbf{CRFinder}'s two
+    core attention mechanisms: bidirectional text-label
+    attention and contrastive text-topic attention,
+    enabling resource need and availability classification
+    beyond keyword-based cues.
+  }
+
+  \resumeItem{
+    Led experiments on earthquake and flood datasets,
+    integrating post text with label and topic information.
+  }
+
+  % Preserve the published abstract's percentage convention.
+
+  \resumeItem{
+    Improved weighted F1 scores by
+    \textbf{7.12\%, 6.44\%, and 7.89\%}
+    over prior methods on the Nepal earthquake,
+    Italy earthquake, and Chennai floods datasets,
+    respectively.
+  }
+
+\resumeItemListEnd
+
+
+%----------CAFUNET----------
+
+\resumePaperHeading
+  {Grounded, Not Learned: Corpus-Induced Topic Anchors
+   and Non-Monotonic Reliability Gating for Multimodal
+   Crisis Informatics}
+  {https://drive.google.com/file/d/18IMQgSe24DteR1TaXHm3EDFCWm1lzve6/view}
+  {S.~S.~Dar, \textbf{M.~Karandikar}, and N.~Kumar}
+  {Under review, ACM Web Conference 2027}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Conditioned both encoders in \textbf{CAFuNet}
+    on fixed, corpus-derived topic representations.
+  }
+
+  \resumeItem{
+    Designed the Context-Gated Calibration module to
+    address non-monotonic feature reliability, where
+    stronger activations may represent noise rather
+    than useful evidence.
+  }
+
+  % Absolute macro-F1 point improvements.
+
+  \resumeItem{
+    Led model implementation, benchmarking, and ablation
+    studies, improving macro-averaged F1 scores by
+    \textbf{4.35 points on CrisisMMD}
+    and \textbf{2.56 points on TSEqD}.
+  }
+
+\resumeItemListEnd
+
+
+%----------KALM-NET----------
+
+\resumePaperHeading
+  {KALM-Net: Knowledge-Constrained Multimodal Reasoning
+   for Crisis Understanding}
+  {https://drive.google.com/file/d/1xOreR6R1Ik2Y_gtlz9XTv8WgfoQrlo-8/view}
+  {S.~S.~Dar, \textbf{M.~Karandikar}, and N.~Kumar}
+  {Under review, AAAI (AISI) 2027}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Developed a per-sample knowledge graph linking
+    visual concepts and textual topics to guide
+    cross-modal attention toward semantic relationships.
+  }
+
+  \resumeItem{
+    Designed a vision-language model (VLM) prompting
+    pipeline to extract visual triplets representing
+    objects and relationships from images; led
+    architectural experiments and ablation studies.
+  }
+
+  % Absolute macro-F1 point improvements.
+
+  \resumeItem{
+    Outperformed baselines by
+    \textbf{2.45 macro-F1 points on MEDIC}
+    and \textbf{3.16 points on TSEqD}.
+  }
+
+\resumeItemListEnd
+
+
+%----------HUMAN ACTIVITY RECOGNITION----------
+
+\resumePaperHeading
+  {Lightweight human activity recognition system for
+   resource constrained environments}
+  {https://doi.org/10.1117/1.JEI.33.4.043025}
+  {\textbf{M.~Karandikar}, A.~Jain, and A.~Srivastava}
+  {Journal of Electronic Imaging}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Designed, implemented, and evaluated a lightweight,
+    privacy-conscious human activity recognition (HAR)
+    pipeline using skeletal joint sequences instead
+    of RGB video.
+  }
+
+  \resumeItem{
+    Developed a \textbf{Raspberry Pi prototype}
+    to evaluate the pipeline's feasibility on
+    resource-constrained hardware.
+  }
+
+  % TODO: Add verified accuracy, inference latency,
+  % model size, or memory consumption.
+
+\resumeItemListEnd
+
+
+%----------COTKG----------
+
+\resumePaperHeading
+  {CoTKG: Chain-of-Thought Knowledge Graph}
+  {https://drive.google.com/file/d/12RVgmTAx_YDoSyiEttaVro6QyDHHSPrt/view}
+  {S.~S.~Dar, \textbf{M.~Karandikar}, and N.~Kumar}
+  {In preparation, intended submission to IEEE TKDE}
+
+\resumeItemListStart
+
+  \resumeItem{
+    Combines LLM-generated reasoning steps, visual relation
+    triplets, and topic clusters within a per-instance
+    heterogeneous knowledge graph to guide image-text
+    reasoning.
+  }
+
+  \resumeItem{
+    Uses graph neighborhoods for hard-negative mining in
+    contrastive learning and sequential rationale decoding
+    under graph adjacency constraints.
+  }
+
+  % TODO: Specify individual design, implementation,
+  % and experimental contributions.
+
+\resumeItemListEnd
+
+
+%-----------KEY COURSES TAKEN-----------
+% Long-version-exclusive content: retained unchanged.
+
+\section{Key Courses Taken}
+
+\resumeSkill
+  {Computer Science}
+  {Database \& Information Systems,
+   Data Structures \& Algorithms,
+   Compiler Techniques,
+   Software Engineering,
+   Design and Analysis of Algorithms (AP: Exceptional Performance),
+   Computer Networks (AP: Exceptional Performance),
+   Operating Systems,
+   Computer Architecture,
+   Machine Learning,
+   Computer Vision}
+
+\resumeSkill
+  {Mathematics}
+  {Calculus, Linear Algebra, Differential Equations,
+   Complex Analysis, Numerical Methods}
+
+
+%-----------SKILLS-----------
+
+\section{Technical Skills}
+\vspace{-2pt}
+
+\begingroup
+\setlength{\parskip}{0.75pt}
+\resumeSkillDense
+  {Languages}
+  {Python, C++, JavaScript, TypeScript, Java, SQL, HTML, CSS}
+
+\resumeSkillDense
+  {Web \& Backend}
+  {FastAPI, Flask, Django, Node.js, NestJS, Express, React,
+   Next.js, REST APIs, WebSockets}
+
+\resumeSkillDense
+  {Databases \& Messaging}
+  {Redis, MongoDB, Firestore, Relational and NoSQL Databases,
+   Apache Kafka, Kafka Connect, Celery}
+
+\resumeSkillDense
+  {Distributed Systems}
+  {Distributed Task Management, Cache Invalidation,
+   Event Streaming, Concurrent Programming}
+
+\resumeSkillDense
+  {Machine Learning \& AI}
+  {PyTorch, TensorFlow, Gymnasium, Stable-Baselines3,
+   PPO, Reinforcement Learning, Contrastive Learning,
+   Multimodal Learning}
+
+\resumeSkillDense
+  {AI Agents}
+  {Large Language Models (LLMs), Claude Agent SDK,
+   Model Context Protocol (MCP), Agent Orchestration,
+   Tool Integration}
+
+\resumeSkillDense
+  {Systems \& Networking}
+  {Multithreading, TCP Sockets, POSIX Shared Memory,
+   Interprocess Communication (IPC), RESP, Ryu, Mininet, SFML}
+
+\resumeSkillDense
+  {Developer Tools \& Platforms}
+  {Git, Docker, Amazon Web Services (AWS), CMake,
+   TensorBoard, Linux, Windows, Kubernetes, GitHub Actions}
+\endgroup
+
+
+%-----------HONORS AND AWARDS-----------
+
+\section{Honors and Awards}
+
+\resumeSingleLine
+  {\textbf{Bronze Medal}, IIT Bombay Techfest:
+   Vision Beyond Limits --- post-earthquake image segmentation}
+  {2022}
+
+\resumeSingleLine
+  {\textbf{Bronze Medal}, Inter-IIT:
+   SaaS Metrics Analyser --- SEC filing analytics for SaaS companies}
+  {2022}
+
+\resumeSingleLine
+  {\textbf{KVPY Fellow}, Indian Institute of Science (IISc),
+   Bangalore}
+  {2020}
+
+\resumeSingleLine
+  {\textbf{Codeforces Expert}, peak rating of 1609}
+  {2023}
+
+\resumeSingleLine
+  {\textbf{1,200+ programming problems solved},
+   Codeforces, LeetCode, and InterviewBit}
+  {2023}
+
+\resumeSingleLine
+  {\textbf{LeetCode Guardian}}
+  {}
+
+
+%-----------LEADERSHIP ROLES-----------
+% Long-version-exclusive section: retained unchanged.
+
+\section{Leadership Roles}
+
+\resumeSkill
+  {Club Head}
+  {Students' Gymkhana Web Team, IIT Indore}
+
+\resumeSkill
+  {Team Leader}
+  {Computer Vision competition organized by the
+   Cynaptics Club, IIT Indore}
+
+\resumeSkill
+  {Team Leader}
+  {IITISoC'21}
+
+\resumeSkill
+  {Discipline Prefect}
+  {Vidya Valley School (2017-2018)}
+
+
+%-----------LEADERSHIP EXPERIENCE-----------
+
+\section{Leadership Experience}
+
+\resumeSingleLine
+  {\textbf{Club Head}, Gymkhana Web Team, IIT Indore}
+  {Feb 2022 -- Feb 2023}
+
+\resumeSingleLine
+  {\textbf{Member, Projects and Events Team},
+   Cynaptics Club, IIT Indore}
+  {Aug 2021 -- May 2024}
+
+% Long-version-exclusive entry: retained unchanged.
+
+\resumeSingleLine
+  {\textbf{Recruited Volunteer}, Programming Club, IIT Indore}
+  {Feb. 2021 -- May 2024}
+
+% Long-version-exclusive entry: retained unchanged.
+
+\resumeSingleLine
+  {\textbf{Member}, Web Team, Students' Gymkhana, IIT Indore}
+  {Oct. 2021 -- May 2024}
+
+\resumeSingleLine
+  {\textbf{Team Lead}, Inter-IIT 2023 ---
+   Grow Simplee's High Prep Problem Statement}
+  {Jan 2023 -- Feb 2023}
+
+% TODO: Add team sizes, deliverables, and measurable
+% leadership contributions, if available.
+
+%-------------------------------------------
+% RESUME ENDS HERE
+%-------------------------------------------
+
+\end{document}

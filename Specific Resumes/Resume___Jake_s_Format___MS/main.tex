@@ -1,0 +1,318 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+% Master resume: retain the full factual record; tailor the Short/MS versions separately.
+
+\documentclass[a4paper]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+% Print addresses literally without creating PDF hyperlink annotations.
+% Monospace supplies a native, clearly visible underscore glyph.
+\newcommand{\expliciturl}[1]{%
+  \begingroup
+  \footnotesize\ttfamily
+  \detokenize{#1}%
+  \endgroup
+}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabularx}{0.97\linewidth}{@{}>{\raggedright\arraybackslash}X r@{}}
+      \small#1 & #2 \\
+    \end{tabularx}\vspace{-7pt}
+}
+
+\newcommand{\resumeLinkedProjectHeading}[2]{
+    \item
+    \begin{tabularx}{0.97\linewidth}{@{}>{\raggedright\arraybackslash}X@{}}
+      \small#1 \\[1pt]
+      \expliciturl{#2} \\
+    \end{tabularx}\vspace{-7pt}
+}
+
+\newcommand{\resumePaperHeading}[3]{
+    \vspace{2pt}\item
+    \begin{tabularx}{0.97\linewidth}[t]{@{}>{\raggedright\arraybackslash}X@{}}
+      \small#1 \\[1pt]
+      \small#3 \\[1pt]
+      \expliciturl{#2} \\
+    \end{tabularx}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape Mihir Karandikar} \\ \vspace{1pt}
+    \small +91-9552946121 $|$ \href{mailto:mihirkkarandikar@gmail.com}{\underline{mihirkkarandikar@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/mihir-karandikar-505177214/}{\underline{LinkedIn}} $|$
+    \href{https://github.com/MihirK1212}{\underline{GitHub}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {IIT Indore (CGPA 9.55/10, Dept. rank 3 out of 80)}{Indore, MP}
+      {Bachelor of Technology in Computer Science and Engineering}{Nov 2020 -- May 2024}
+    \resumeSubheading
+      {MP Junior College (93.7\%)}{Pune, MH}
+      {Senior Secondary (MSBSHSE, Maharashtra State Board)}{June 2018 -- Sep 2020}
+    \resumeSubheading
+      {Vidya Valley School (94.7\%)}{Pune, MH}
+      {Secondary (ICSE Board)}{Graduated May 2018}
+  \resumeSubHeadingListEnd
+
+%-----------RESEARCH-----------
+\section{Research Work}
+{\small Research on reliable crisis classification from text and images, and efficient activity recognition on constrained hardware.}
+  \resumeSubHeadingListStart
+    \resumePaperHeading
+      {\textbf{A contrastive topic-aware attentive framework with label encodings for post-disaster resource classification}}
+      {https://doi.org/10.1016/j.knosys.2024.112526}
+      {S.~S.~Dar, \textbf{M.~Karandikar}, M.~Z.~U.~Rehman, S.~Bansal, and N.~Kumar \mbox{\textit{[Knowledge-Based Systems]}}}
+      \resumeItemListStart
+        \resumeItem{Contributed to designing \textbf{CRFinder}'s two core attention mechanisms, bidirectional text-label attention and contrastive text-topic attention, to identify resource needs and availability beyond keyword cues.}
+        \resumeItem{Led experiments on earthquake and flood datasets, connecting post text with label and topic information.}
+        % Percentages below preserve the published abstract's reporting convention (the 6--8\% range in the statement of purpose).
+        \resumeItem{Improved weighted F1 by \textbf{7.12\%, 6.44\%, and 7.89\%} over prior methods on the Nepal earthquake, Italy earthquake, and Chennai floods datasets, respectively.}
+      \resumeItemListEnd
+
+    \resumePaperHeading
+      {\textbf{Grounded, Not Learned: Corpus-Induced Topic Anchors and Non-Monotonic Reliability Gating for Multimodal Crisis Informatics}}
+      {https://drive.google.com/file/d/18IMQgSe24DteR1TaXHm3EDFCWm1lzve6/view}
+      {S.~S.~Dar, \textbf{M.~Karandikar}, and N.~Kumar \mbox{\textit{[Under review, ACM Web Conference 2027]}}}
+      \resumeItemListStart
+        \resumeItem{Conditioned both encoders in \textbf{CAFuNet} on fixed, corpus-derived topics}
+        \resumeItem{Designed the Context-Gated Calibration module to handle non-monotonic feature reliability, where stronger activations may reflect noise rather than useful evidence.}
+        % Absolute macro-F1 gains; the statement of purpose rounds these to 4.3\% and 2.6\%.
+        \resumeItem{Led implementation, benchmarking, and ablations; macro-F1 improved by \textbf{4.35 points on CrisisMMD} and \textbf{2.56 on TSEqD}.}
+      \resumeItemListEnd
+
+    \resumePaperHeading
+      {\textbf{KALM-Net: Knowledge-Constrained Multimodal Reasoning for Crisis Understanding}}
+      {https://drive.google.com/file/d/1xOreR6R1Ik2Y_gtlz9XTv8WgfoQrlo-8/view}
+      {S.~S.~Dar, \textbf{M.~Karandikar}, and N.~Kumar \mbox{\textit{[Under review, AAAI (AISI) 2027]}}}
+      \resumeItemListStart
+        \resumeItem{Built a per-sample knowledge graph linking visual concepts and text topics to guide cross-modal attention toward semantic relationships.}
+        \resumeItem{Designed the VLM prompting pipeline to extract visual triplets (objects and relations) from images, and led experiments and ablations on the architecture.}
+        % Table 1 macro-F1: MEDIC 69.36 vs 66.91 = 2.45; TSEqD 80.15 vs 76.99 = 3.16. SOP reports this as a 2--3\% macro-F1 gain.
+        \resumeItem{Outperformed strong baselines by \textbf{2.45 macro-F1 points on MEDIC} and \textbf{3.16 points on TSEqD}.}
+      \resumeItemListEnd
+
+    \resumePaperHeading
+      {\textbf{Lightweight human activity recognition system for resource constrained environments}}
+      {https://doi.org/10.1117/1.JEI.33.4.043025}
+      {\textbf{M.~Karandikar}, A.~Jain, and A.~Srivastava \mbox{\textit{[Journal of Electronic Imaging]}}}
+      \resumeItemListStart
+        \resumeItem{Designed, implemented, and evaluated a lightweight, privacy-conscious activity-recognition pipeline using skeletal joint sequences instead of RGB video.}
+        \resumeItem{Built a \textbf{Raspberry Pi prototype} to test the pipeline's feasibility on constrained hardware.}
+      \resumeItemListEnd
+
+    \resumePaperHeading
+      {\textbf{CoTKG: Chain-of-Thought Knowledge Graph}}
+      {https://drive.google.com/file/d/12RVgmTAx_YDoSyiEttaVro6QyDHHSPrt/view}
+      {S.~S.~Dar, \textbf{M.~Karandikar}, and N.~Kumar \mbox{\textit{[In preparation, planning to submit to IEEE TKDE]}}}
+      \resumeItemListStart
+        \resumeItem{Combines LLM-generated reasoning steps, visual relation triplets, and topic clusters in a per-instance heterogeneous knowledge graph to guide image--text reasoning.}
+        \resumeItem{Uses graph neighborhoods to mine hard negatives for contrastive learning, and decodes rationale steps sequentially under graph adjacency constraints.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{Software Developer}
+{June 2024 -- Present}
+{D. E. Shaw India}{Hyderabad, TS}
+\resumeItemListStart
+\resumeItem{Serve as the \textbf{primary technical point of contact} for the performance dashboard, portfolio screen and data layer, and trading tool, all of which are critical applications used by traders.}
+\resumeItem{\textbf{Performance dashboard:} Maintain one of the team's most-used tools for viewing investment performance metrics. Refactored the backend into modular components using design patterns to simplify onboarding new asset classes and data sources.}
+\resumeItem{\textbf{Caching:} Reduced load time from \textbf{5--6 seconds to approximately 100 ms} with Redis caching in the Node.js layer; built Kafka-driven invalidation to refresh cached data after upstream changes.}
+\resumeItem{\textbf{Portfolio platform:} Developed Private Credit data infrastructure spanning \textbf{billions of records} for a widely used dashboard that brings positions and profit and loss (P\&L) into one view. Unified core business logic in one layer and exposed portfolio data through consistent APIs.}
+\resumeItem{\textbf{Trading tool:} Developed a critical part of the trade-placement pipeline, enabling traders to move from manual Excel workflows to a tool for placing trades in the market. Integrated real-time data streaming with Kafka}
+\resumeItemListEnd
+
+\resumeSubheading
+{Software Developer Intern}
+{May 2023 -- June 2023}
+{D. E. Shaw India}{Hyderabad, TS}
+\resumeItemListStart
+\resumeItem{Built a Private Credit deal-onboarding tool that unified \textbf{4 deal stages} into one pipeline and dashboard, giving users a single place to access each stage.}
+\resumeItem{Automated onboarding workflows and integrated the tool with existing firm systems using Python, React, SQL, MongoDB, caching layers, and internal frameworks.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeLinkedProjectHeading
+          {\textbf{Assistant Gateway} $|$ \emph{Python, FastAPI, Celery, Redis, Anthropic Claude}}
+          {https://github.com/MihirK1212/assistant-gateway}
+          \resumeItemListStart
+            \resumeItem{Built a modular framework that connects LLM agents to backend services. A pluggable FastAPI router adds chat creation, messaging, interaction history, and task-status APIs through a single integration function.}
+            \resumeItem{Designed a provider-independent \texttt{Agent} interface with a Claude Agent SDK implementation and MCP integration, separating conversation orchestration from model-specific execution and tool registration.}
+            \resumeItem{Built a RESTTool interface  to expose backend APIs as LLM tools.}
+            \resumeItem{Built ClauqBTM, a Celery + Redis-backed distributed task manager with a subscription provider for subscribing to task events}
+          \resumeItemListEnd
+
+      \resumeLinkedProjectHeading
+          {\textbf{Chrono Cache} $|$ \emph{C++, Kafka, RESP}}
+          {https://github.com/MihirK1212/chrono-cache}
+          \resumeItemListStart
+            \resumeItem{Built a Redis-like cache from scratch in C++, with a chained hash map using stripe locking for concurrent access}
+            \resumeItem{Implemented thread-safe sorted sets with an AVL tree for Redis sorted set operations}
+            \resumeItem{Implemented Redis Serialization Protocol (RESP) parsing and serialization, key-value commands, TTL-based expiry, and persistence controls; added a Python client for interacting with the server.}
+            \resumeItem{Built a multithreaded TCP server with a \texttt{poll()}-based event loop per worker to handle connection acceptance, reads, writes, and teardown.}
+            \resumeItem{Logged key-value updates, deletions, and TTL changes to a compacted Kafka topic. Implemented startup replay with per-key sequence checks and expiry-time handling to rebuild key-value state.}
+          \resumeItemListEnd
+
+      \resumeLinkedProjectHeading
+          {\textbf{Route Planning for Optimized On-Time Delivery} $|$ \emph{Inter IIT 2023, Python, FastAPI, Next.js, MongoDB, C++}}
+          {https://github.com/MihirK1212/warehouse-delivery-optimization}
+          \resumeItemListStart
+            \resumeItem{Built a warehouse platform for item scanning, dispatch, and shipment monitoring. A Next.js app and FastAPI/MongoDB backend call C++ heuristics that cluster deliveries onto riders and order routes by deadlines, bag capacity, and travel cost, including insertion of new pickups into active routes.}
+            \resumeItem{\textbf{Team lead} for Grow Simplee's high-preparation problem statement; the work spanned software development, competitive programming, machine learning, and hardware.}
+            \resumeItem{Ranked \textbf{6th among 23 IITs}.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+%
+%-----------KEY COURSES TAKEN-----------
+\section{Key Courses Taken}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Computer Science}{: Database \& Information Systems, Data Structures \& Algorithms, Compiler Techniques, Software Engineering, Design and Analysis of Algorithms (AP: Exceptional Performance), Computer Networks (AP: Exceptional Performance), Operating Systems, Computer Architecture, Machine Learning, Computer Vision} \\
+     \textbf{Mathematics}{: Calculus, Linear Algebra, Differential Equations, Complex Analysis, Numerical Methods} \\
+      }
+    }
+ \end{itemize}
+
+
+\section{Achievements}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading{\textbf{Bronze Medal}, IITB TechFest: Vision Beyond Limits: 2D image segmentation in a post-earthquake scenario}{2022}
+    \resumeProjectHeading{\textbf{Bronze Medal}, Inter-IIT: SaaS Metrics Analyser: SEC filing analytics for SaaS companies}{2022}
+    \resumeProjectHeading{\textbf{KVPY Fellow}, Indian Institute of Science, Bangalore}{2020}
+  \resumeSubHeadingListEnd
+
+
+\section{Positions of Responsibility}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading{\textbf{Club Head}, Gymkhana Web Team, IIT Indore}{Feb. 2022 -- Feb. 2023}
+    \resumeProjectHeading{\textbf{Member, Projects and Events Team}, Cynaptics Club, IIT Indore}{Aug. 2021 -- May 2024}
+    \resumeProjectHeading{\textbf{Team Lead}, Inter IIT'23 -- Grow Simplee's High Prep Problem Statement}{Jan. 2023 -- Feb. 2023}
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
